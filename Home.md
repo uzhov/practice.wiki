@@ -47,5 +47,5 @@
 # Тест-кейс
 
 
-![image](https://user-images.githubusercontent.com/90501212/176228464-ae9bf836-419b-4cab-a7b0-a8928f87fb09.png)
+![image](https://user-images.githubusercontent.com/90501212/176233492-30ad8c69-00be-48a6-a588-cfd5c99b7339.png)
 
