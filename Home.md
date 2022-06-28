@@ -16,35 +16,35 @@
 * Java – строго типизированный объектно-ориентированный язык программирования общего назначения, разработанный компанией Sun Microsystems.
 
 
-Диаграмма вариантов использования
+# Диаграмма вариантов использования
 
 ![image](https://user-images.githubusercontent.com/90501212/176227084-8874ea03-5de9-413e-b081-b8774014dae1.png)
 
 
-Диаграмма классов
+# Диаграмма классов
 
 ![image](https://user-images.githubusercontent.com/90501212/176227641-f392c46f-efbf-4ace-b0e7-1eb15bf2ac84.png)
 
 
-Диаграмма компонентов
+# Диаграмма компонентов
 
 
 ![image](https://user-images.githubusercontent.com/90501212/176227820-6859869b-6a87-4fc3-b328-8447207c194f.png)
 
 
-Диаграмма деятельности 
+# Диаграмма деятельности 
 
 
 ![image](https://user-images.githubusercontent.com/90501212/176228026-e6d632b4-c9cc-48b5-942f-94f99135fc58.png)
 
 
-Интерфейс приложения
+# Интерфейс приложения
 
 
 ![image](https://user-images.githubusercontent.com/90501212/176228237-0d730c93-f725-470e-897a-4ccd21300090.png)
 
 
-Тест-кейс
+# Тест-кейс
 
 
 ![image](https://user-images.githubusercontent.com/90501212/176228464-ae9bf836-419b-4cab-a7b0-a8928f87fb09.png)
