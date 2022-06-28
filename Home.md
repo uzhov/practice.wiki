@@ -15,3 +15,24 @@
 * Проект разрабатывался на языке JavaFX в среде разработки IntelliJ IDEA Community Edition, так как данный язык наиболее полно раскрывает все преимущества среды разработки;
 * Java – строго типизированный объектно-ориентированный язык программирования общего назначения, разработанный компанией Sun Microsystems.
 
+
+Диаграмма вариантов использования
+
+![image](https://user-images.githubusercontent.com/90501212/176227084-8874ea03-5de9-413e-b081-b8774014dae1.png)
+
+
+Диаграмма классов
+
+![image](https://user-images.githubusercontent.com/90501212/176227641-f392c46f-efbf-4ace-b0e7-1eb15bf2ac84.png)
+
+
+Диаграмма компонентов
+
+
+![image](https://user-images.githubusercontent.com/90501212/176227820-6859869b-6a87-4fc3-b328-8447207c194f.png)
+
+
+Диаграмма деятельности 
+
+
+![image](https://user-images.githubusercontent.com/90501212/176228026-e6d632b4-c9cc-48b5-942f-94f99135fc58.png)
